@@ -1,0 +1,516 @@
+/* Kıvılcım Dans Okulu - ortak stil dosyası
+   Renk paleti: gece moru #1c0f33, kıvılcım pembesi #ff4f8b,
+                altın sarısı #ffc94a, açık lila #f7f1ff
+   Yazı tipleri: Righteous (başlıklar), Poppins (metin) */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #f7f1ff;
+  color: #1c0f33;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img,
+iframe {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Righteous", "Poppins", sans-serif;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin: 2rem 0 1rem;
+  color: #1c0f33;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 5px;
+  margin-top: 0.4rem;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #ff4f8b, #ffc94a);
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+a {
+  color: #ff4f8b;
+}
+
+/* ---------- Header ve menü ---------- */
+header {
+  background: #1c0f33;
+  color: #fff;
+  padding: 0.8rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  border-bottom: 5px solid #ff4f8b;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.marka {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.marka img {
+  width: 48px;
+  height: 48px;
+}
+
+.marka span {
+  font-family: "Righteous", sans-serif;
+  font-size: 1.35rem;
+  letter-spacing: 1px;
+}
+
+.marka small {
+  display: block;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.7rem;
+  color: #ffc94a;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+nav a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  border: 2px solid transparent;
+  transition: background 0.25s, border-color 0.25s, color 0.25s;
+}
+
+nav a:hover {
+  border-color: #ffc94a;
+  color: #ffc94a;
+}
+
+nav a.aktif {
+  background: #ff4f8b;
+  color: #fff;
+}
+
+/* ---------- Ana bölüm ---------- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.sahne {
+  background: #1c0f33;
+  color: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.sahne img {
+  width: 100%;
+  height: auto;
+}
+
+.sahne-metin {
+  padding: 1.5rem;
+}
+
+.sahne-metin h1 span {
+  color: #ffc94a;
+}
+
+.buton {
+  display: inline-block;
+  background: #ff4f8b;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.7rem 1.6rem;
+  border: none;
+  border-radius: 999px;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #b8255c;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.buton:hover {
+  background: #ffc94a;
+  color: #1c0f33;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 0 #c99520;
+}
+
+.buton-ikinci {
+  background: transparent;
+  border: 2px solid #ffc94a;
+  color: #ffc94a;
+  box-shadow: none;
+  margin-left: 0.5rem;
+}
+
+/* Rakamlar şeridi */
+.rakamlar {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.rakam {
+  background: #fff;
+  border-radius: 18px;
+  padding: 1rem;
+  text-align: center;
+  border-top: 5px solid #ffc94a;
+}
+
+.rakam strong {
+  display: block;
+  font-family: "Righteous", sans-serif;
+  font-size: 1.8rem;
+  color: #ff4f8b;
+}
+
+/* Liste */
+.yildiz-liste {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+
+.yildiz-liste li {
+  padding: 0.5rem 0 0.5rem 2rem;
+  position: relative;
+}
+
+.yildiz-liste li::before {
+  content: "✦";
+  position: absolute;
+  left: 0.3rem;
+  color: #ff4f8b;
+  font-size: 1.1rem;
+}
+
+/* ---------- Kartlar ---------- */
+.kartlar {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.kart {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(28, 15, 51, 0.12);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s;
+}
+
+.kart:hover {
+  transform: rotate(-1.5deg) translateY(-4px);
+}
+
+.kart img {
+  width: 100%;
+  height: auto;
+}
+
+.kart-icerik {
+  padding: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.kart-icerik p {
+  font-size: 0.88rem;
+  flex: 1;
+}
+
+.etiket {
+  display: inline-block;
+  font-size: 0.72rem;
+  background: #f7f1ff;
+  color: #6b3fa0;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.4rem;
+}
+
+.fiyat {
+  font-family: "Righteous", sans-serif;
+  font-size: 1.2rem;
+  color: #ff4f8b;
+}
+
+.fiyat small {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.75rem;
+  color: #6b5a80;
+}
+
+/* ---------- Tablo ---------- */
+.tablo-kutu {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  font-size: 0.9rem;
+}
+
+caption {
+  font-family: "Righteous", sans-serif;
+  font-size: 1.1rem;
+  text-align: left;
+  padding: 0.6rem 0;
+}
+
+th {
+  background: #1c0f33;
+  color: #ffc94a;
+  font-weight: 600;
+}
+
+th,
+td {
+  padding: 0.6rem;
+  text-align: left;
+  border-bottom: 1px solid #e6dcf5;
+}
+
+tbody tr:nth-child(even) {
+  background: #fbf8ff;
+}
+
+tbody tr:hover {
+  background: #ffe6ef;
+}
+
+/* ---------- Hakkımızda ---------- */
+.iki-sutun {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.yuvarlak-resim {
+  border-radius: 24px;
+  width: 100%;
+  height: auto;
+}
+
+.egitmenler {
+  display: grid;
+  gap: 1rem;
+}
+
+.egitmen {
+  background: #fff;
+  border-radius: 18px;
+  padding: 1rem;
+  border-left: 6px solid #ff4f8b;
+}
+
+.alinti {
+  background: linear-gradient(135deg, #ff4f8b, #ffc94a);
+  color: #1c0f33;
+  padding: 1.5rem;
+  border-radius: 24px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 2rem;
+}
+
+/* ---------- Form ---------- */
+.form-kutu {
+  background: #fff;
+  padding: 1.2rem;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(28, 15, 51, 0.12);
+}
+
+.alan {
+  margin-bottom: 1rem;
+}
+
+.alan label,
+fieldset legend {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 2px solid #e6dcf5;
+  border-radius: 12px;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  background: #fbf8ff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #ff4f8b;
+}
+
+fieldset {
+  border: 2px dashed #e6dcf5;
+  border-radius: 12px;
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.secenek {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-right: 1rem;
+}
+
+.secenek label {
+  font-weight: 400;
+  margin: 0;
+}
+
+.onay {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.onay input {
+  margin-top: 0.35rem;
+}
+
+.harita {
+  width: 100%;
+  height: 320px;
+  border: 0;
+  border-radius: 20px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: #1c0f33;
+  color: #d9cdee;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-top: 5px solid #ffc94a;
+  font-size: 0.9rem;
+}
+
+footer strong {
+  color: #ffc94a;
+}
+
+/* ---------- Bilgisayar (768px ve üstü) ---------- */
+@media (min-width: 768px) {
+  h1 {
+    font-size: 2.8rem;
+  }
+
+  header {
+    padding: 0.8rem 2rem;
+  }
+
+  .sahne-metin {
+    padding: 2rem 2.5rem;
+  }
+
+  .rakamlar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .kartlar {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .iki-sutun {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .egitmenler {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Çok dar telefonlar */
+@media (max-width: 400px) {
+  .buton-ikinci {
+    margin: 0.6rem 0 0;
+  }
+
+  nav a {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.85rem;
+  }
+}

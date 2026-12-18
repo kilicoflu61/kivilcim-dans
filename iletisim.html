@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kıvılcım Dans Okulu | İletişim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Righteous&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="marka" href="index.html">
+      <img src="resimler/logo.svg" alt="Kıvılcım Dans Okulu logosu: dans eden figür" width="48" height="48">
+      <span>Kıvılcım<small>DANS OKULU</small></span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="urunler.html">Dans Türleri</a></li>
+        <li><a class="aktif" href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>İletişim</h1>
+
+    <div class="iki-sutun">
+      <section>
+        <h2>Deneme Dersi Kaydı</h2>
+        <p>Formu doldurun, ilk dersiniz ücretsiz! Ekibimiz kaydınızı onaylamak için sizi arayacak.</p>
+        <form class="form-kutu">
+          <div class="alan">
+            <label for="adsoyad">Ad Soyad</label>
+            <input type="text" id="adsoyad" name="adsoyad" required>
+          </div>
+          <div class="alan">
+            <label for="eposta">E-posta</label>
+            <input type="email" id="eposta" name="eposta" required>
+          </div>
+          <div class="alan">
+            <label for="telefon">Telefon</label>
+            <input type="tel" id="telefon" name="telefon" placeholder="05xx xxx xx xx" required>
+          </div>
+          <div class="alan">
+            <label for="tarih">Deneme dersi tarihi</label>
+            <input type="date" id="tarih" name="tarih" required>
+          </div>
+          <div class="alan">
+            <label for="kisi">Katılacak kişi sayısı</label>
+            <input type="number" id="kisi" name="kisi" min="1" max="4" value="1">
+          </div>
+          <div class="alan">
+            <label for="dans">Dans türü</label>
+            <select id="dans" name="dans" required>
+              <option value="">Seçiniz</option>
+              <option value="salsa">Salsa</option>
+              <option value="bale">Bale</option>
+              <option value="hiphop">Hip Hop</option>
+              <option value="tango">Arjantin Tangosu</option>
+              <option value="halk">Halk Dansları</option>
+              <option value="modern">Modern Dans</option>
+              <option value="zumba">Zumba</option>
+            </select>
+          </div>
+          <fieldset>
+            <legend>Dans deneyiminiz</legend>
+            <span class="secenek">
+              <input type="radio" id="seviye1" name="seviye" value="yok" required>
+              <label for="seviye1">Hiç yok</label>
+            </span>
+            <span class="secenek">
+              <input type="radio" id="seviye2" name="seviye" value="biraz">
+              <label for="seviye2">Biraz var</label>
+            </span>
+            <span class="secenek">
+              <input type="radio" id="seviye3" name="seviye" value="deneyimli">
+              <label for="seviye3">Deneyimliyim</label>
+            </span>
+          </fieldset>
+          <div class="alan">
+            <label for="not">Notunuz</label>
+            <textarea id="not" name="not" rows="4" placeholder="Sağlık durumunuz, tercih ettiğiniz saat vb."></textarea>
+          </div>
+          <div class="onay">
+            <input type="checkbox" id="onay" name="onay" required>
+            <label for="onay">Kişisel verilerimin kayıt amacıyla kullanılmasını kabul ediyorum.</label>
+          </div>
+          <button class="buton" type="submit">Deneme Dersine Kaydol</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Bize Ulaşın</h2>
+        <h3>Adres</h3>
+        <p>Ritim Sokak No: 8, Moda, Kadıköy / İstanbul (hayali adres)</p>
+        <h3>Çalışma Saatleri</h3>
+        <ul class="yildiz-liste">
+          <li>Hafta içi: 10:00 - 22:00</li>
+          <li>Hafta sonu: 09:30 - 19:00</li>
+        </ul>
+        <h3>Harita</h3>
+        <iframe class="harita" title="Kıvılcım Dans Okulu konumunu gösteren harita" src="https://www.openstreetmap.org/export/embed.html?bbox=29.0180%2C40.9780%2C29.0360%2C40.9880&amp;layer=mapnik" width="600" height="320" loading="lazy"></iframe>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Kıvılcım Dans Okulu &middot; Bu site bir okul ödevidir, işletme hayalidir.</p>
+    <p>Hazırlayan: <strong>Mehmet Akif Kılıçarslan</strong></p>
+  </footer>
+</body>
+</html>
