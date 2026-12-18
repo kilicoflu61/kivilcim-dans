@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#f3e9ff"/>
+  <rect y="290" width="800" height="110" fill="#c89b6d"/>
+  <g stroke="#a97c50" stroke-width="2">
+    <line x1="0" y1="320" x2="800" y2="320"/><line x1="0" y1="350" x2="800" y2="350"/><line x1="0" y1="380" x2="800" y2="380"/>
+  </g>
+  <rect x="60" y="60" width="680" height="220" fill="#cfe8f5" stroke="#8a6db0" stroke-width="8"/>
+  <g stroke="#8a6db0" stroke-width="4"><line x1="230" y1="60" x2="230" y2="280"/><line x1="400" y1="60" x2="400" y2="280"/><line x1="570" y1="60" x2="570" y2="280"/></g>
+  <rect x="40" y="200" width="720" height="10" rx="5" fill="#ffc94a"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="10" stroke="#2b1250">
+    <circle cx="300" cy="150" r="16" fill="#2b1250" stroke="none"/>
+    <path d="M300 168 L300 235 M300 185 L260 205 M300 185 L345 165 M300 235 L280 300 M300 235 L325 300"/>
+    <circle cx="500" cy="150" r="16" fill="#ff4f8b" stroke="none"/>
+    <path d="M500 168 L505 235 M502 185 L460 165 M502 185 L545 205 M505 235 L480 300 M505 235 L540 290" stroke="#ff4f8b"/>
+  </g>
+</svg>
