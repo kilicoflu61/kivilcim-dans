@@ -89,6 +89,7 @@
             <label for="onay">Kişisel verilerimin kayıt amacıyla kullanılmasını kabul ediyorum.</label>
           </div>
           <button class="buton" type="submit">Deneme Dersine Kaydol</button>
+          <p id="form-mesaj" role="status"></p>
         </form>
       </section>
 
@@ -111,5 +112,15 @@
     <p>&copy; 2026 Kıvılcım Dans Okulu &middot; Bu site bir okul ödevidir, işletme hayalidir.</p>
     <p>Hazırlayan: <strong>Mehmet Akif Kılıçarslan</strong></p>
   </footer>
+
+  <script>
+    // Ödev demosu: bilgiler hiçbir yere gönderilmez, yalnızca mesaj gösterilir.
+    const form = document.querySelector('.form-kutu');
+    form.addEventListener('submit', function (olay) {
+      olay.preventDefault();
+      form.reset();
+      document.getElementById('form-mesaj').textContent = 'Kaydınız alındı (ödev demosu).';
+    });
+  </script>
 </body>
 </html>
